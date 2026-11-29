@@ -1,14 +1,14 @@
-## Statistics and Probability
+### Statistics and Probability
 
 
-### Syllabus or Learning Topics
-
-
----
-
-### Assignments & Practical Tasks
+#### Syllabus or Learning Topics
 
 
 ---
 
-### References & Notes
+#### Assignments & Practical Tasks
+
+
+---
+
+#### References & Notes
